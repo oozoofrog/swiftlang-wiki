@@ -11,18 +11,17 @@ site_dir: site
 theme:
   name: material
   language: ko
+  font: false
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: deep orange
-      accent: orange
+    - scheme: default
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: 다크 모드로 전환
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: deep orange
-      accent: orange
+    - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: 라이트 모드로 전환
@@ -39,6 +38,10 @@ theme:
     - toc.follow
   icon:
     repo: fontawesome/brands/github
+
+extra_css:
+  - https://oozoofrog.dev/assets/journal.css
+  - stylesheets/journal.css
 
 plugins:
   - search:

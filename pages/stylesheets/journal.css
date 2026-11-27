@@ -1,0 +1,20 @@
+:root {
+  --md-text-font: "Gaegu";
+  --md-code-font: "Gaegu";
+}
+body[data-md-color-scheme] {
+  --md-default-bg-color: var(--paper);
+  --md-default-fg-color: var(--ink);
+  --md-primary-fg-color: var(--paper);
+  --md-primary-bg-color: var(--ink);
+  --md-typeset-color: var(--ink);
+  --md-typeset-a-color: var(--frog-green);
+  --md-accent-fg-color: var(--frog-green);
+}
+body[data-md-color-scheme="slate"] {
+  --paper: #242829;
+  --ink: #f8f3e9;
+  --frog-green: #adccea;
+}
+body[data-md-color-scheme="slate"]::before { opacity: .22; }
+.md-header { border-bottom: 1px solid var(--surface-border); }
