@@ -18,3 +18,15 @@ body[data-md-color-scheme="slate"] {
 }
 body[data-md-color-scheme="slate"]::before { opacity: .22; }
 .md-header { border-bottom: 1px solid var(--surface-border); }
+
+.wiki-blog-home {
+  display: inline-flex;
+  align-items: center;
+  gap: .2rem;
+  min-height: 44px;
+  padding-inline: .35rem;
+  white-space: nowrap;
+  font-size: .85rem;
+}
+.wiki-blog-home:hover,
+.wiki-blog-home:focus-visible { text-decoration: underline; }
